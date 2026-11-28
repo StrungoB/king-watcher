@@ -140,3 +140,4 @@
 [24/11/2026 20:23:25] Nuovi orari: Un Weekend Artificiale | - Giovedì 26/11: 19:00 | - Venerdì 27/11: 19:00 | - Sabato 28/11: 15:40 | - Domenica 29/11: 14:40 | - Lunedì 30/11: 19:00 | - Martedì 01/12: 19:00 | - Mercoledì 02/12: 19:00 | Rilevato il: 24/11/2026 20:23:23
 [27/11/2026 22:52:08] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
 [28/11/2026 04:21:08] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
+[28/11/2026 21:02:06] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
