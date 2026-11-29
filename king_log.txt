@@ -141,3 +141,4 @@
 [27/11/2026 22:52:08] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
 [28/11/2026 04:21:08] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
 [28/11/2026 21:02:06] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
+[29/11/2026 01:57:23] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
