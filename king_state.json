@@ -1,12 +1,64 @@
 {
  "films": {
+  "Avengers: Doomsday": {
+   "first_seen": "06/12/2026 18:56:20",
+   "shows": {
+    "30802": {
+     "label": "Mercoledì 16/12: 18:45 19:30 20:30",
+     "first_seen": "06/12/2026 18:56:20"
+    },
+    "30800": {
+     "label": "Mercoledì 16/12: 18:45 19:30 20:30",
+     "first_seen": "06/12/2026 18:56:20"
+    },
+    "30801": {
+     "label": "Mercoledì 16/12: 18:45 19:30 20:30",
+     "first_seen": "06/12/2026 18:56:20"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "Avengers: Doomsday - Infinity Vision": {
+   "first_seen": "06/12/2026 18:56:20",
+   "shows": {
+    "30798": {
+     "label": "Mercoledì 16/12: 17:40 21:15",
+     "first_seen": "06/12/2026 18:56:20"
+    },
+    "30799": {
+     "label": "Mercoledì 16/12: 17:40 21:15",
+     "first_seen": "06/12/2026 18:56:20"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "Dune - Parte Tre": {
+   "first_seen": "06/12/2026 18:56:20",
+   "shows": {
+    "30803": {
+     "label": "Mercoledì 16/12: 18:10 21:30",
+     "first_seen": "06/12/2026 18:56:20"
+    },
+    "30804": {
+     "label": "Mercoledì 16/12: 18:10 21:30",
+     "first_seen": "06/12/2026 18:56:20"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "Dune - Parte Tre - Anteprima": {
+   "first_seen": "06/12/2026 18:56:20",
+   "shows": {
+    "30797": {
+     "label": "Martedì 15/12: 20:15",
+     "first_seen": "06/12/2026 18:56:20"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
+  },
   "Behemoth! - Una Vita. Da Ricomporre": {
    "first_seen": "02/12/2026 08:55:17",
    "shows": {
-    "30775": {
-     "label": "Domenica 06/12: 16:25",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30730": {
      "label": "Lunedì 07/12: 21:00",
      "first_seen": "02/12/2026 08:55:17"
@@ -20,111 +72,33 @@
      "first_seen": "02/12/2026 08:55:17"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
   },
-  "Buddy - V.M14": {
-   "first_seen": "03/12/2026 11:02:38",
+  "V.M.14 Buddy - V.M14": {
+   "first_seen": "06/12/2026 18:56:20",
    "shows": {
     "30792": {
      "label": "Domenica 06/12: 21:00",
-     "first_seen": "03/12/2026 11:02:38"
+     "first_seen": "06/12/2026 18:56:20"
     },
     "30793": {
      "label": "Lunedì 07/12: 21:15",
-     "first_seen": "03/12/2026 11:02:38"
+     "first_seen": "06/12/2026 18:56:20"
     },
     "30794": {
      "label": "Martedì 08/12: 21:00",
-     "first_seen": "03/12/2026 11:02:38"
+     "first_seen": "06/12/2026 18:56:20"
     },
     "30795": {
      "label": "Mercoledì 09/12: 21:15",
-     "first_seen": "03/12/2026 11:02:38"
+     "first_seen": "06/12/2026 18:56:20"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
-  },
-  "Novembre 1963 - L'Assassinio Di J.F. Ken": {
-   "first_seen": "02/12/2026 08:55:17",
-   "shows": {
-    "30777": {
-     "label": "Domenica 06/12: 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30718": {
-     "label": "Lunedì 07/12: 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30778": {
-     "label": "Martedì 08/12: 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30719": {
-     "label": "Mercoledì 09/12: 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    }
-   },
-   "last_seen": "06/12/2026 10:52:03"
-  },
-  "Shrek - 25° Anniversario": {
-   "first_seen": "02/12/2026 08:55:17",
-   "shows": {
-    "30767": {
-     "label": "Domenica 06/12: 17:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30702": {
-     "label": "Lunedì 07/12: 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30768": {
-     "label": "Martedì 08/12: 17:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30703": {
-     "label": "Mercoledì 09/12: 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    }
-   },
-   "last_seen": "06/12/2026 10:52:03"
-  },
-  "Un'Altra Notte Violenta E Silenziosa - V": {
-   "first_seen": "03/12/2026 11:02:38",
-   "shows": {
-    "30771": {
-     "label": "Domenica 06/12: 21:10",
-     "first_seen": "03/12/2026 11:02:38"
-    },
-    "30714": {
-     "label": "Lunedì 07/12: 21:20",
-     "first_seen": "03/12/2026 11:02:38"
-    },
-    "30772": {
-     "label": "Martedì 08/12: 21:10",
-     "first_seen": "03/12/2026 11:02:38"
-    },
-    "30715": {
-     "label": "Mercoledì 09/12: 21:20",
-     "first_seen": "03/12/2026 11:02:38"
-    }
-   },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
   },
   "Hexe - Il Regno Delle Streghe": {
    "first_seen": "24/11/2026 20:23:23",
    "shows": {
-    "30751": {
-     "label": "Domenica 06/12: 14:30 16:40 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30753": {
-     "label": "Domenica 06/12: 14:30 16:40 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30769": {
-     "label": "Domenica 06/12: 14:30 16:40 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30694": {
      "label": "Lunedì 07/12: 19:00",
      "first_seen": "02/12/2026 08:55:17"
@@ -146,19 +120,11 @@
      "first_seen": "02/12/2026 08:55:17"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
   },
   "Hunger Games - L'Alba Sulla Mietitura": {
    "first_seen": "17/11/2026 20:04:02",
    "shows": {
-    "30759": {
-     "label": "Domenica 06/12: 14:40 17:40 20:40",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30761": {
-     "label": "Domenica 06/12: 14:40 17:40 20:40",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30763": {
      "label": "Domenica 06/12: 14:40 17:40 20:40",
      "first_seen": "02/12/2026 08:55:17"
@@ -184,33 +150,21 @@
      "first_seen": "02/12/2026 08:55:17"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
   },
   "Il Re Dei Re - La Piu' Grande Storia Mai": {
    "first_seen": "02/12/2026 08:55:17",
    "shows": {
-    "30781": {
-     "label": "Domenica 06/12: 14:40",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30782": {
      "label": "Martedì 08/12: 14:40",
      "first_seen": "02/12/2026 08:55:17"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
   },
   "La Notte Delle Fragole": {
    "first_seen": "24/11/2026 20:23:23",
    "shows": {
-    "30773": {
-     "label": "Domenica 06/12: 14:30 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30785": {
-     "label": "Domenica 06/12: 14:30 19:00",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30726": {
      "label": "Lunedì 07/12: 19:00",
      "first_seen": "02/12/2026 08:55:17"
@@ -228,15 +182,29 @@
      "first_seen": "02/12/2026 08:55:17"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "Novembre 1963 - L'Assassinio Di J.F. Ken": {
+   "first_seen": "02/12/2026 08:55:17",
+   "shows": {
+    "30718": {
+     "label": "Lunedì 07/12: 19:00",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30778": {
+     "label": "Martedì 08/12: 19:00",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30719": {
+     "label": "Mercoledì 09/12: 19:00",
+     "first_seen": "02/12/2026 08:55:17"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
   },
   "Scrooge E Gli Spiriti Del Natale": {
    "first_seen": "10/11/2026 23:31:01",
    "shows": {
-    "30765": {
-     "label": "Domenica 06/12: 14:40 21:20",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30779": {
      "label": "Domenica 06/12: 14:40 21:20",
      "first_seen": "02/12/2026 08:55:17"
@@ -258,19 +226,29 @@
      "first_seen": "02/12/2026 08:55:17"
     }
    },
-   "last_seen": "06/12/2026 10:52:03"
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "Shrek - 25° Anniversario": {
+   "first_seen": "02/12/2026 08:55:17",
+   "shows": {
+    "30702": {
+     "label": "Lunedì 07/12: 19:00",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30768": {
+     "label": "Martedì 08/12: 17:00",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30703": {
+     "label": "Mercoledì 09/12: 19:00",
+     "first_seen": "02/12/2026 08:55:17"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
   },
   "Ti Presento I Fotter": {
    "first_seen": "24/11/2026 20:23:23",
    "shows": {
-    "30783": {
-     "label": "Domenica 06/12: 16:50 19:00 21:15",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30755": {
-     "label": "Domenica 06/12: 16:50 19:00 21:15",
-     "first_seen": "02/12/2026 08:55:17"
-    },
     "30757": {
      "label": "Domenica 06/12: 16:50 19:00 21:15",
      "first_seen": "02/12/2026 08:55:17"
@@ -294,6 +272,72 @@
     "30699": {
      "label": "Mercoledì 09/12: 21:15",
      "first_seen": "02/12/2026 08:55:17"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "V.M.14 Un'Altra Notte Violenta E Silenziosa - V": {
+   "first_seen": "02/12/2026 08:55:17",
+   "shows": {
+    "30771": {
+     "label": "Domenica 06/12: 21:10",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30714": {
+     "label": "Lunedì 07/12: 21:20",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30772": {
+     "label": "Martedì 08/12: 21:10",
+     "first_seen": "02/12/2026 08:55:17"
+    },
+    "30715": {
+     "label": "Mercoledì 09/12: 21:20",
+     "first_seen": "02/12/2026 08:55:17"
+    }
+   },
+   "last_seen": "06/12/2026 18:56:20"
+  },
+  "Buddy - V.M14": {
+   "first_seen": "03/12/2026 11:02:38",
+   "shows": {
+    "30792": {
+     "label": "Domenica 06/12: 21:00",
+     "first_seen": "03/12/2026 11:02:38"
+    },
+    "30793": {
+     "label": "Lunedì 07/12: 21:15",
+     "first_seen": "03/12/2026 11:02:38"
+    },
+    "30794": {
+     "label": "Martedì 08/12: 21:00",
+     "first_seen": "03/12/2026 11:02:38"
+    },
+    "30795": {
+     "label": "Mercoledì 09/12: 21:15",
+     "first_seen": "03/12/2026 11:02:38"
+    }
+   },
+   "last_seen": "06/12/2026 10:52:03"
+  },
+  "Un'Altra Notte Violenta E Silenziosa - V": {
+   "first_seen": "03/12/2026 11:02:38",
+   "shows": {
+    "30771": {
+     "label": "Domenica 06/12: 21:10",
+     "first_seen": "03/12/2026 11:02:38"
+    },
+    "30714": {
+     "label": "Lunedì 07/12: 21:20",
+     "first_seen": "03/12/2026 11:02:38"
+    },
+    "30772": {
+     "label": "Martedì 08/12: 21:10",
+     "first_seen": "03/12/2026 11:02:38"
+    },
+    "30715": {
+     "label": "Mercoledì 09/12: 21:20",
+     "first_seen": "03/12/2026 11:02:38"
     }
    },
    "last_seen": "06/12/2026 10:52:03"
@@ -358,40 +402,6 @@
     "30623": {
      "label": "Mercoledì 02/12: 19:00",
      "first_seen": "24/11/2026 20:23:23"
-    }
-   },
-   "last_seen": "02/12/2026 08:55:17"
-  },
-  "V.M.14 Un'Altra Notte Violenta E Silenziosa - V": {
-   "first_seen": "02/12/2026 08:55:17",
-   "shows": {
-    "30789": {
-     "label": "Giovedì 03/12: 21:20",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30713": {
-     "label": "Venerdì 04/12: 21:20",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30742": {
-     "label": "Sabato 05/12: 22:10",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30771": {
-     "label": "Domenica 06/12: 21:10",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30714": {
-     "label": "Lunedì 07/12: 21:20",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30772": {
-     "label": "Martedì 08/12: 21:10",
-     "first_seen": "02/12/2026 08:55:17"
-    },
-    "30715": {
-     "label": "Mercoledì 09/12: 21:20",
-     "first_seen": "02/12/2026 08:55:17"
     }
    },
    "last_seen": "02/12/2026 08:55:17"
@@ -954,5 +964,6 @@
    "last_seen": "07/10/2026 17:10:47"
   }
  },
- "keyword_alerted": false
+ "keyword_alerted": true,
+ "keyword_first_seen": "06/12/2026 18:56:20"
 }

@@ -155,3 +155,9 @@
 [02/12/2026 08:55:21] Nuovo film: V.M.14 Un'Altra Notte Violenta E Silenziosa - V | - Giovedì 03/12: 21:20 | - Venerdì 04/12: 21:20 | - Sabato 05/12: 22:10 | - Domenica 06/12: 21:10 | - Lunedì 07/12: 21:20 | - Martedì 08/12: 21:10 | - Mercoledì 09/12: 21:20 | Rilevato il: 02/12/2026 08:55:17
 [03/12/2026 11:02:38] Nuovo film: Buddy - V.M14 | - Giovedì 03/12: 21:16 | - Venerdì 04/12: 21:15 | - Sabato 05/12: 22:00 | - Domenica 06/12: 21:00 | - Lunedì 07/12: 21:15 | - Martedì 08/12: 21:00 | - Mercoledì 09/12: 21:15 | Rilevato il: 03/12/2026 11:02:38
 [03/12/2026 11:02:38] Nuovo film: Un'Altra Notte Violenta E Silenziosa - V | - Giovedì 03/12: 21:20 | - Venerdì 04/12: 21:20 | - Sabato 05/12: 22:10 | - Domenica 06/12: 21:10 | - Lunedì 07/12: 21:20 | - Martedì 08/12: 21:10 | - Mercoledì 09/12: 21:20 | Rilevato il: 03/12/2026 11:02:38
+[06/12/2026 18:56:20] AVENGERS: DOOMSDAY trovato! | La parola chiave e' comparsa su: programmazione | Rilevato il: 06/12/2026 18:56:20 | Controlla: https://www.multisalaking.it/
+[06/12/2026 18:56:20] Nuovo film: Avengers: Doomsday | - Mercoledì 16/12: 18:45 19:30 20:30 | - Mercoledì 16/12: 18:45 19:30 20:30 | - Mercoledì 16/12: 18:45 19:30 20:30 | Rilevato il: 06/12/2026 18:56:20
+[06/12/2026 18:56:21] Nuovo film: Avengers: Doomsday - Infinity Vision | - Mercoledì 16/12: 17:40 21:15 | - Mercoledì 16/12: 17:40 21:15 | Rilevato il: 06/12/2026 18:56:20
+[06/12/2026 18:56:23] Nuovo film: Dune - Parte Tre | - Mercoledì 16/12: 18:10 21:30 | - Mercoledì 16/12: 18:10 21:30 | Rilevato il: 06/12/2026 18:56:20
+[06/12/2026 18:56:23] Nuovo film: Dune - Parte Tre - Anteprima | - Martedì 15/12: 20:15 | Rilevato il: 06/12/2026 18:56:20
+[06/12/2026 18:56:24] Nuovo film: V.M.14 Buddy - V.M14 | - Domenica 06/12: 21:00 | - Lunedì 07/12: 21:15 | - Martedì 08/12: 21:00 | - Mercoledì 09/12: 21:15 | Rilevato il: 06/12/2026 18:56:20
