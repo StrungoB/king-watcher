@@ -161,3 +161,4 @@
 [06/12/2026 18:56:23] Nuovo film: Dune - Parte Tre | - Mercoledì 16/12: 18:10 21:30 | - Mercoledì 16/12: 18:10 21:30 | Rilevato il: 06/12/2026 18:56:20
 [06/12/2026 18:56:23] Nuovo film: Dune - Parte Tre - Anteprima | - Martedì 15/12: 20:15 | Rilevato il: 06/12/2026 18:56:20
 [06/12/2026 18:56:24] Nuovo film: V.M.14 Buddy - V.M14 | - Domenica 06/12: 21:00 | - Lunedì 07/12: 21:15 | - Martedì 08/12: 21:00 | - Mercoledì 09/12: 21:15 | Rilevato il: 06/12/2026 18:56:20
+[07/12/2026 23:18:22] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
