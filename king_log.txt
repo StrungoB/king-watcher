@@ -187,3 +187,4 @@
 [20/12/2026 17:31:28] Nuovi orari: Avengers: Doomsday | - Martedì 22/12: 20:00 | Rilevato il: 20/12/2026 17:31:28
 [21/12/2026 09:42:53] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
 [21/12/2026 19:28:22] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
+[22/12/2026 01:44:58] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
