@@ -213,3 +213,4 @@
 [29/12/2026 01:14:03] Nuovo film: Werwulf - V.M.14 | - Venerdì 01/01: 18:45 21:30 | - Venerdì 01/01: 18:45 21:30 | - Sabato 02/01: 18:45 21:30 | - Sabato 02/01: 18:45 21:30 | - Domenica 03/01: 18:45 21:30 | - Domenica 03/01: 18:45 21:30 | - Lunedì 04/01: 18:45 21:30 | - Lunedì 04/01: 18:45 21:30 | - Martedì 05/01: 18:45 21:30 | - Martedì 05/01: 18:45 21:30 | Rilevato il: 29/12/2026 01:14:00
 [29/12/2026 16:37:40] Nuovi orari: Bentornati Al Sud | - Sabato 02/01: 14:00 16:50 19:10 21:30 | - Domenica 03/01: 14:00 16:50 19:10 21:30 | - Lunedì 04/01: 14:00 16:50 19:10 21:30 | - Martedì 05/01: 14:00 16:50 19:10 21:30 | Rilevato il: 29/12/2026 16:37:40
 [29/12/2026 16:37:40] Nuovi orari: Rocky Sono Io | - Sabato 02/01: 18:55 21:30 | - Domenica 03/01: 18:55 21:30 | - Lunedì 04/01: 18:55 21:30 | - Martedì 05/01: 18:55 21:30 | Rilevato il: 29/12/2026 16:37:40
+[30/12/2026 02:51:58] ATTENZIONE: pagina senza film (anomalia del sito?), controllo ignorato.
